@@ -1,0 +1,169 @@
+
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0df;
+    color: #30251f;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #e86c32, #cf5724);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    box-shadow: 0 4px 12px rgba(90, 48, 20, 0.15);
+}
+
+.header h1 {
+    margin-bottom: 8px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.header p {
+    font-size: 16px;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    margin: 35px auto;
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #cf5724;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Search box */
+.search-box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 35px;
+}
+
+.search-box input {
+    width: 400px;
+    padding: 14px;
+    border: 1px solid #e9c7af;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    background-color: white;
+    transition: 0.3s;
+}
+
+.search-box input:focus {
+    border-color: #e86c32;
+    box-shadow: 0 0 6px rgba(232, 108, 50, 0.3);
+}
+
+/* Food container - Flexbox */
+.food-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Individual food card */
+.food-container div {
+    background-color: white;
+    width: 280px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(90, 48, 20, 0.10);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.food-container div:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(90, 48, 20, 0.18);
+}
+
+/* Food image */
+.food-container img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Food name */
+.food-container b {
+    display: block;
+    margin: 14px 0;
+    color: #e86c32;
+    font-size: 19px;
+}
+
+/* Food description */
+.food-container i {
+    display: block;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: justify;
+    color: #786b62;
+}
+
+/* Horizontal line */
+.food-container hr {
+    display: none;
+}
+
+/* Footer */
+.footer {
+    background-color: #30251f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 45px;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 15px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+
+    .header {
+        padding: 22px 15px;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    .container h2 {
+        font-size: 23px;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+
+    .food-container {
+        gap: 20px;
+    }
+
+    .food-container div {
+        width: 100%;
+    }
+}

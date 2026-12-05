@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Foodie - Food Menu Dashboard</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="foodMenuApp.js" defer></script>
+</head>
+
+<body onload="loadFoodDetails()">
+
+    <!-- Header -->
+    <header class="header">
+
+        <h1>🍽️ Foodie <span id="userName"></span></h1>
+
+        <p>Good Food Good Mood</p>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <h2>Explore Our Menu</h2>
+
+        <p class="menu-subtitle">
+            Discover delicious food and explore your favourite dishes!
+        </p>
+
+        <!-- Search Box -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="foodName"
+                placeholder="🔍 Search your favourite food..."
+            >
+
+        </div>
+
+        <!-- Food Details -->
+        <section id="result" class="food-container"></section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>Good Food Good Mood</p>
+
+        <p>© 2026 Foodie | All Rights Reserved</p>
+
+    </footer>
+
+</body>
+
+</html>

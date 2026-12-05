@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - Login</title>
+
+    <script src="checkLoginDetails.js" defer></script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #fff0df, #fbd0ad);
+            font-family: Arial, sans-serif;
+        }
+
+        .login-card {
+            width: 100%;
+            max-width: 430px;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 35px rgba(90, 48, 20, 0.15);
+        }
+
+        .brand {
+            color: #e86c32;
+            font-size: 32px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .login-title {
+            text-align: center;
+            font-weight: bold;
+            color: #30251f;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #888;
+            margin-bottom: 30px;
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: #40332c;
+        }
+
+        .form-control {
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+        }
+
+        .form-control:focus {
+            border-color: #e86c32;
+            box-shadow: 0 0 5px rgba(232, 108, 50, 0.3);
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #e86c32;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .login-btn:hover {
+            background-color: #cf5724;
+            color: white;
+        }
+
+        .reset-btn {
+            width: 100%;
+            padding: 10px;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        .footer-text {
+            text-align: center;
+            color: #999;
+            font-size: 13px;
+            margin-top: 25px;
+        }
+
+        @media (max-width: 480px) {
+            .login-card {
+                margin: 15px;
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-card">
+
+        <div class="brand">🍽️ Foodie</div>
+
+        <h2 class="login-title">Welcome Back!</h2>
+
+        <p class="subtitle">
+            Login to explore delicious food.
+        </p>
+
+        <form action="foodMenuDashboard.html"
+              onsubmit="return checkLoginDetails()">
+
+            <div class="mb-3">
+                <label for="emailId" class="form-label">
+                    Email Address
+                </label>
+
+                <input type="email"
+                       class="form-control"
+                       id="emailId"
+                       placeholder="Enter your email"
+                       required>
+            </div>
+
+            <div class="mb-3">
+                <label for="password" class="form-label">
+                    Password
+                </label>
+
+                <div class="input-group">
+                    <input type="password"
+                           class="form-control"
+                           id="password"
+                           placeholder="Enter your password"
+                           required>
+
+                    <button class="btn btn-outline-secondary"
+                            type="button"
+                            onclick="togglePassword()">
+                        Show
+                    </button>
+                </div>
+            </div>
+
+            <button type="submit" class="btn login-btn">
+                Login
+            </button>
+
+            <button type="reset"
+                    class="btn btn-outline-secondary reset-btn">
+                Reset
+            </button>
+
+        </form>
+
+        <p class="footer-text">
+            Good Food Good Mood
+        </p>
+
+    </div>
+
+    <script>
+        function togglePassword() {
+            let password = document.getElementById("password");
+
+            if (password.type === "password") {
+                password.type = "text";
+            } else {
+                password.type = "password";
+            }
+        }
+    </script>
+
+</body>
+</html>
